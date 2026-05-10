@@ -1,13 +1,13 @@
 # Hi, I'm Harshita Sharma 👋
 
-## Data Analyst | SQL | Tableau | Power BI | Python
+# Data Analyst | SQL | Tableau | Power BI | Python
 
 Passionate about transforming raw data into meaningful insights through analytics, dashboards, and visualization.  
 Skilled in SQL, Tableau, Power BI, Excel, and Python with hands-on experience in data analysis, reporting, and exploratory data analysis (EDA).
 
 ---
 
-## 🛠️ Skills & Tools
+# 🛠 Skills & Tools
 
 - SQL
 - PostgreSQL
@@ -22,44 +22,49 @@ Skilled in SQL, Tableau, Power BI, Excel, and Python with hands-on experience in
 
 ---
 
-## 📊 Featured Projects
+# 📊 Featured Projects
 
-### 🔹 Amazon Brazil SQL Analysis
+## 🔹 [Amazon Brazil SQL Analysis](https://github.com/harshitasharma1424/amazon-brazil-sql-analysis)
+
 - Performed customer behavior and sales analysis using PostgreSQL
 - Used joins, CTEs, subqueries, and window functions
-- Analyzed payment trends, revenue growth, and customer segmentation
-
-### 🔹 Swiggy Web Traffic Dashboard
-- Built an interactive Tableau dashboard for traffic and conversion analysis
-- Designed KPI cards, filters, and storytelling dashboards
-- Identified engagement and user behavior trends
-
-### 🔹 Bumble User Behavior Analysis
-- Conducted exploratory data analysis using Python
-- Cleaned missing values, handled outliers, and created visualizations
-- Analyzed demographic, income, and lifestyle trends
-
-### 🔹 Flipkart Customer Retention Analysis
-- Analyzed customer service and CSAT data using Excel
-- Built dashboards and reports to identify retention-related insights
-- Used pivot tables, correlation analysis, and KPI tracking
+- Analyzed revenue trends, product performance, and customer segmentation
 
 ---
 
-## 📈 Currently Learning
+## 🔹 [Bumble User Behavior Analysis](https://github.com/harshitasharma1424/bumble-user-behavior-analysis-python)
 
-- Advanced SQL
-- Power BI Dashboarding
-- Business Analytics
-- Data Storytelling
+- Conducted exploratory data analysis (EDA) using Python
+- Performed missing value handling, outlier detection, and feature analysis
+- Created visualizations using Matplotlib and Seaborn
+
+### Tools Used
+Python • Pandas • NumPy • Matplotlib • Seaborn
 
 ---
 
-## 🔗 Connect With Me
+## 🔹 [Swiggy Web Traffic Dashboard](https://github.com/harshitasharma1424/swiggy-web-traffic-analysis-tableau)
+
+- Built an interactive Tableau dashboard analyzing web traffic and conversion trends
+- Tracked KPIs like sessions, bounce rate, conversion rate, and session duration
+- Created device, geography, and traffic source analysis dashboards
+
+### Tools Used
+Tableau Public • Excel • Dashboard Design
+
+---
+
+# 🌐 Tableau Public
+
+[View My Tableau Dashboards](https://public.tableau.com/app/profile/harshita.sharma1388)
+
+---
+
+# 📫 Connect With Me
 
 - LinkedIn: www.linkedin.com/in/harshitasharma1424
-- Tableau Public: https://public.tableau.com/app/profile/harshita.sharma1388
+- Email: harshitamahershi@gmail.com
 
 ---
 
-⭐ Exploring data to create impactful business insights.
+⭐ Always learning, building, and exploring data-driven problem solving.
